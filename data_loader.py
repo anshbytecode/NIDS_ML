@@ -5,7 +5,9 @@ from src.config import DATA_DIR, NSL_KDD_COLUMNS, ATTACK_CATEGORY_MAP
 
 SOURCE_NSL_KDD_DIRS = [
     r"c:\Users\hp\OneDrive\Desktop\anshnew\infosys\nsl-kdd",
+    
     r"c:\Users\hp\OneDrive\Desktop\anshnew\infosys"
+    
     
 ]
 def ensure_dataset_available():
