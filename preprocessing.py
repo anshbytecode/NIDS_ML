@@ -60,6 +60,7 @@ class NIDSPreprocessor:
         return X
         
     def transform_single(self, flow_dict: dict):
+        
         """Converts a single flow dictionary (from packet sniffer/API) into a model input vector."""
         row = {}
         for col in SELECTED_FEATURES:
