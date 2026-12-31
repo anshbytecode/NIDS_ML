@@ -8,6 +8,7 @@ from src.config import MODELS_DIR
 
 # 25 primary features for fast, accurate tabular inference and live packet extraction
 SELECTED_FEATURES = [
+    
     "duration", "protocol_type", "service", "flag", "src_bytes", "dst_bytes",
     "land", "wrong_fragment", "urgent", "hot", "num_failed_logins", "logged_in",
     "num_compromised", "root_shell", "count", "srv_count", "serror_rate",
